@@ -1,0 +1,148 @@
+{
+"ceilingmaterial":[
+  {
+    "id": 1,
+    "products": "Ceiling Materials",
+    "Brand": "Gyproc (Saint-Gobain)",
+    "image": "public/assets/images/ceilingmaterial/gyproc.webp",
+    "category": [
+      {
+        "type": "Gypsum Board Ceilings",
+        "usage": "False ceilings in homes, offices, commercial buildings"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Ceiling Materials",
+    "Brand": "Armstrong Ceiling",
+    "image":"public/assets/images/ceilingmaterial/armstrong.jpg",
+    "category": [
+      {
+        "type": "Mineral Fiber & Grid Ceilings",
+        "usage": "Offices, hospitals, commercial spaces"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Ceiling Materials",
+    "Brand": "USG Boral",
+    "image":"public/assets/images/ceilingmaterial/usg.webp",
+    "category": [
+      {
+        "type": "Gypsum & Acoustic Ceilings",
+        "usage": "Residential, commercial interiors"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Ceiling Materials",
+    "Brand": "Knauf India",
+    "image":"public/assets/images/ceilingmaterial/knauf.jpeg",
+    "category": [
+      {
+        "type": "Gypsum Board Systems",
+        "usage": "False ceilings, drywall systems"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Ceiling Materials",
+    "Brand": "Hunter Douglas",
+    "image":"public/assets/images/ceilingmaterial/hunterdouglas.jpeg",
+    "category": [
+      {
+        "type": "Metal & Designer Ceilings",
+        "usage": "Airports, malls, high-end commercial projects"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Ceiling Materials",
+    "Brand": "Rockfon",
+    "image":"public/assets/images/ceilingmaterial/rockfon.jpg",
+    "category": [
+      {
+        "type": "Acoustic Stone Wool Ceilings",
+        "usage": "Offices, auditoriums, hospitals"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Ceiling Materials",
+    "Brand": "Saint-Gobain Ecophon",
+    "image":"public/assets/images/ceilingmaterial/ecophon.jpeg",
+    "category": [
+      {
+        "type": "Acoustic Ceiling Panels",
+        "usage": "Soundproofing applications"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Ceiling Materials",
+    "Brand": "Aerolite (HIL)",
+    "image":"public/assets/images/ceilingmaterial/aerolite.jpg",
+    "category": [
+      {
+        "type": "Fiber Cement Boards",
+        "usage": "Industrial and exterior ceilings"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Ceiling Materials",
+    "Brand": "Everest Industries",
+    "image":"public/assets/images/ceilingmaterial/everest.jpeg",
+    "category": [
+      {
+        "type": "Fiber Cement & Boards",
+        "usage": "Exterior ceilings, soffits"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Ceiling Materials",
+    "Brand": "Shera (Mahaphant)",
+    "image":"public/assets/images/ceilingmaterial/shera.jpeg",
+    "category": [
+      {
+        "type": "Fiber Cement Ceiling Boards",
+        "usage": "Outdoor and wet area ceilings"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Ceiling Materials",
+    "Brand": "Alstrong",
+    "image":"public/assets/images/ceilingmaterial/alstrong.jpg",
+    "category": [
+      {
+        "type": "Metal & Aluminum Ceilings",
+        "usage": "Commercial interiors"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "products": "Ceiling Materials",
+    "Brand": "Gypcore",
+    "image":"public/assets/images/ceilingmaterial/gypcore.jpeg",
+    "category": [
+      {
+        "type": "Gypsum Boards",
+        "usage": "False ceilings, partitions"
+      }
+    ]
+  }
+]
+}

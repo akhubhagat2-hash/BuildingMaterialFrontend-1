@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "products": "Steel Rod",
+    "Brand": "Tata",
+    "price": 1200,
+    "description": "High-quality steel rod for construction purposes.",
+    "image": "/assets/images/background/banner1.jpg"
+  },
+  {
+    "id": 2,
+    "products": "Cement Bag",
+    "Brand": "UltraTech",
+    "price": 450,
+    "description": "Durable cement bag for strong and long-lasting construction.",
+    "image": "/assets/images/background/banner2.jpg"
+  },
+  {
+    "id": 3,
+    "products": "PVC Pipe",
+    "Brand": "Ashirvad",
+    "price": 300,
+    "description": "High-quality PVC pipe for plumbing and water supply.",
+    "image": "/assets/images/background/banner3.jpg"
+  },
+  {
+    "id": 4,
+    "products": "Bricks",
+    "Brand": "Standard",
+    "price": 5,
+    "description": "Standard bricks for basic construction needs.",
+    "image": "/assets/images/background/masonry.jpg"
+  },
+  {
+    "id": 5,
+    "products": "Wooden Planks",
+    "Brand": "Greenply",
+    "price": 800,
+    "description": "High-quality wooden planks for construction and furniture making.",
+    "image": "/assets/images/background/Timber.jpeg"
+  }
+]

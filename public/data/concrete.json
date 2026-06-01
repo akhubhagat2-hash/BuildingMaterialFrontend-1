@@ -1,0 +1,252 @@
+{
+
+"concrete":[
+  {
+    "id": 1,
+    "products": "Concrete",
+    "Brand": "Plain Cement Concrete (PCC)",
+    "image":"assets/images/concrete/PCC.webp",
+    "category": [
+      {
+        "type": "Basic",
+        "description": "Concrete without reinforcement",
+        "usage": "Base work, flooring"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Concrete",
+    "Brand": "Reinforced Cement Concrete (RCC)",
+    "image":"assets/images/concrete/rcc.jpeg",
+    "category": [
+      {
+        "type": "Structural",
+        "description": "Concrete with steel reinforcement",
+        "usage": "Beams, slabs, columns"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Concrete",
+    "Brand": "Prestressed Concrete (PSC)",
+    "image":"assets/images/concrete/prc.webp",
+    "category": [
+      {
+        "type": "Advanced",
+        "description": "Pre-tensioned steel reinforcement",
+        "usage": "Bridges, large spans"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Concrete",
+    "Brand": "Precast Concrete",
+    "image":"assets/images/concrete/precast.jpeg",
+    "category": [
+      {
+        "type": "Manufactured",
+        "description": "Cast in factory then transported",
+        "usage": "Panels, beams"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Concrete",
+    "Brand": "Ready Mix Concrete (RMC)",
+    "image":"assets/images/concrete/rmc.jpg",
+    "category": [
+      {
+        "type": "Supply",
+        "description": "Factory-mixed concrete",
+        "usage": "Buildings, houses"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Concrete",
+    "Brand": "High Strength Concrete (HSC)",
+    "image":"assets/images/concrete/hsc.jpeg",
+    "category": [
+      {
+        "type": "Performance",
+        "description": "High compressive strength",
+        "usage": "High-rise buildings"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Concrete",
+    "Brand": "High Performance Concrete (HPC)",
+    "image":"assets/images/concrete/hpc.webp",
+    "category": [
+      {
+        "type": "Performance",
+        "description": "Durable and strong",
+        "usage": "Bridges, infrastructure"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Concrete",
+    "Brand": "Self Compacting Concrete (SCC)",
+    "image":"assets/images/concrete/scc.jpg",
+    "category": [
+      {
+        "type": "Special",
+        "description": "Flows without vibration",
+        "usage": "Complex structures"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Concrete",
+    "Brand": "Lightweight Concrete",
+    "image":"assets/images/concrete/lightweight.webp",
+    "category": [
+      {
+        "type": "Special",
+        "description": "Low density concrete",
+        "usage": "Partitions, insulation"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Concrete",
+    "Brand": "Heavyweight Concrete",
+    "image":"assets/images/concrete/heavyweight.jpg",
+    "category": [
+      {
+        "type": "Special",
+        "description": "High density concrete",
+        "usage": "Radiation shielding"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Concrete",
+    "Brand": "Air Entrained Concrete",
+    "image":"assets/images/concrete/airentrained.jpg",
+    "category": [
+      {
+        "type": "Durability",
+        "description": "Air bubbles for freeze resistance",
+        "usage": "Cold regions"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "products": "Concrete",
+    "Brand": "Fiber Reinforced Concrete (FRC)",
+    "image":"assets/images/concrete/fiberreinforced.jpg",
+    "category": [
+      {
+        "type": "Reinforced",
+        "description": "Fibers added for strength",
+        "usage": "Industrial floors"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "products": "Concrete",
+    "Brand": "Polymer Concrete",
+    "image":"assets/images/concrete/polymer.jpg",
+    "category": [
+      {
+        "type": "Special",
+        "description": "Uses polymer instead of cement",
+        "usage": "Repair works"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "products": "Concrete",
+    "Brand": "Shotcrete",
+    "image":"assets/images/concrete/shotcrete.webp",
+    "category": [
+      {
+        "type": "Application",
+        "description": "Sprayed concrete",
+        "usage": "Tunnels, slopes"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "products": "Concrete",
+    "Brand": "Stamped Concrete",
+    "image":"assets/images/concrete/stamped.jpeg",
+    "category": [
+      {
+        "type": "Decorative",
+        "description": "Patterned surface finish",
+        "usage": "Driveways"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "products": "Concrete",
+    "Brand": "Pervious Concrete",
+    "image":"assets/images/concrete/pervious.jpg",
+    "category": [
+      {
+        "type": "Eco",
+        "description": "Allows water through",
+        "usage": "Parking areas"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "products": "Concrete",
+    "Brand": "Roller Compacted Concrete",
+    "image":"assets/images/concrete/rollercompacted.webp",
+    "category": [
+      {
+        "type": "Road",
+        "description": "Compact concrete for pavements",
+        "usage": "Roads"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "products": "Concrete",
+    "Brand": "Mass Concrete",
+    "image":"assets/images/concrete/massconcrete.jpg",
+    "category": [
+      {
+        "type": "Structural",
+        "description": "Large volume concrete",
+        "usage": "Dams, foundations"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "products": "Concrete",
+    "Brand": "Decorative Concrete",
+    "image":"assets/images/concrete/decorative.webp",
+    "category": [
+      {
+        "type": "Finish",
+        "description": "Aesthetic concrete",
+        "usage": "Interiors, landscaping"
+      }
+    ]
+  }
+]
+}

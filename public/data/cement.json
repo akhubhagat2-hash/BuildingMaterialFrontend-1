@@ -1,0 +1,121 @@
+{
+
+"Cement_details": [
+  
+{
+  "id": 1,
+    "products": "Cement",
+    "Brand": "UltraTech Cement",
+    "image": "assets/images/cement/ultratech.jpg",
+    "category": [
+      {"type": "OPC 33", "usage": "Plastering, masonry"},
+      {"type": "OPC 43", "usage": "Normal construction"},
+      {"type": "OPC 53", "usage": "Slab, beam, RCC"},
+      {"type": "PPC", "usage": "Durable, less cracks"},
+      {"type": "PSC", "usage": "Coastal / moisture areas"}
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Cement",
+    "Brand": "ACC Cement",
+    "image":"assets/images/cement/Acccement.webp",
+    "category": [
+      {"type": "OPC 33", "usage": "General work"},
+      {"type": "OPC 43", "usage": "Construction"},
+      {"type": "OPC 53", "usage": "Structural work"},
+      {"type": "PPC", "usage": "Durable construction"}
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Cement",
+    "Brand": "Dalmia Cement",
+    "image":"assets/images/cement/dalmia.jpeg",
+    "category": [
+      {"type": "OPC 33", "usage": "Plastering, masonry"},
+      {"type": "OPC 43", "usage": "Normal construction"},
+      {"type": "OPC 53", "usage": "Structural work"},
+      {"type": "PPC", "usage": "Durable construction"},
+      {"type": "PSC", "usage": "Coastal / moisture areas"}
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Cement",
+    "Brand": "Shree Cement",
+    "image":"assets/images/cement/shreecement.jpg",
+    "category": [
+      {"type": "OPC 33", "usage": "Plastering, masonry"},
+      {"type": "OPC 43", "usage": "Normal construction"},
+      {"type": "OPC 53", "usage": "Structural work"},
+      {"type": "PPC", "usage": "Durable construction"}
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Cement",
+    "Brand": "Birla Cement",
+    "image":"assets/images/cement/birlacement.jpeg",
+    "category": [
+      {"type": "OPC 33", "usage": "Plastering, masonry"},
+      {"type": "OPC 43", "usage": "Normal construction"},
+      {"type": "OPC 53", "usage": "Structural work"},
+      {"type": "PPC", "usage": "Durable construction"},
+      {"type": "PSC", "usage": "Coastal / moisture areas"}
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Cement",
+    "Brand": "Ambuja Cement",
+    "image":"assets/images/cement/ambujacement.jpeg",
+    "category": [
+      {"type": "OPC 33", "usage": "Plastering, masonry"},
+      {"type": "OPC 43", "usage": "Normal construction"},
+      {"type": "OPC 53", "usage": "Structural work"},
+      {"type": "PPC", "usage": "Durable construction"},
+      {"type": "PSC", "usage": "Coastal / moisture areas"}
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Cement",
+    "Brand": "JK Cement",
+    "image":"assets/images/cement/jkcement.webp",
+    "category": [
+      {"type": "OPC 33", "usage": "Plastering, masonry"},
+      {"type": "OPC 43", "usage": "Normal construction"},
+      {"type": "OPC 53", "usage": "Structural work"},
+      {"type": "PPC", "usage": "Durable construction"},
+      {"type": "PSC", "usage": "Coastal / moisture areas"}
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Cement",
+    "Brand": "Mangalam Cement",
+    "image":"assets/images/cement/mangalamcement.jpeg",
+    "category": [
+      {"type": "OPC 33", "usage": "Plastering, masonry"},
+      {"type": "OPC 43", "usage": "Normal construction"},
+      {"type": "OPC 53", "usage": "Structural work"},
+      {"type": "PPC", "usage": "Durable construction"},
+      {"type": "PSC", "usage": "Coastal / moisture areas"}
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Cement",
+    "Brand": "Sanghi Cement",
+    "image":"assets/images/cement/sanghicement.jpeg",
+    "category": [
+      {"type": "OPC 33", "usage": "Plastering, masonry"},
+      {"type": "OPC 43", "usage": "Normal construction"},
+      {"type": "OPC 53", "usage": "Structural work"},
+      {"type": "PPC", "usage": "Durable construction"},
+      {"type": "PSC", "usage": "Coastal / moisture areas"}
+    ]
+  }
+]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@gmail.com",
+    "role": "Admin"
+  },
+  {
+    "id": 2,
+    "name": "Customer User",
+    "email": "user@gmail.com",
+    "role": "Customer"
+  },
+  {
+    "id": 3,
+    "name": "Vendor User",
+    "email": "vendor@gmail.com",
+    "role": "Vendor"
+  }
+]

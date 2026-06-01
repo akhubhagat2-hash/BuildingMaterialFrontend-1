@@ -1,0 +1,185 @@
+{
+"plumbingmaterial":
+[
+  {
+    "id": 1,
+    "products": "Plumbing Materials",
+    "Brand": "Ashirvad Pipes",
+    "image":"public/assets/images/plumbingmaterial/ashirvad.png",
+    "category": [
+      {
+        "type": "CPVC / UPVC Pipes",
+        "usage": "Water supply, residential plumbing"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Plumbing Materials",
+    "Brand": "Supreme Industries",
+    "image":"public/assets/images/plumbingmaterial/supreme.jpg",
+    "category": [
+      {
+        "type": "PVC / CPVC / HDPE Pipes",
+        "usage": "Drainage, water supply, infrastructure"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Plumbing Materials",
+    "Brand": "Finolex Pipes",
+    "image":"public/assets/images/plumbingmaterial/finolex.jpeg",
+    "category": [
+      {
+        "type": "PVC / CPVC Pipes",
+        "usage": "Residential and commercial plumbing"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Plumbing Materials",
+    "Brand": "Astral Pipes",
+    "image":"public/assets/images/plumbingmaterial/astral.jpeg",
+    "category": [
+      {
+        "type": "CPVC / Plumbing Systems",
+        "usage": "Hot & cold water systems"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Plumbing Materials",
+    "Brand": "Prince Pipes",
+    "image":"public/assets/images/plumbingmaterial/prince.avif",
+    "category": [
+      {
+        "type": "Plumbing & Drainage Pipes",
+        "usage": "Residential and industrial applications"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Plumbing Materials",
+    "Brand": "Sintex",
+    "image":"public/assets/images/plumbingmaterial/sintex.jpeg",
+    "category": [
+      {
+        "type": "Water Tanks & Plastic Products",
+        "usage": "Water storage systems"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Plumbing Materials",
+    "Brand": "Kirloskar Brothers",
+    "image":"public/assets/images/plumbingmaterial/kirloskar.jpeg",
+    "category": [
+      {
+        "type": "Pumps & Water Systems",
+        "usage": "Water supply, pressure boosting"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Plumbing Materials",
+    "Brand": "Crompton",
+    "image":"public/assets/images/plumbingmaterial/crompton.jpeg",
+    "category": [
+      {
+        "type": "Pumps & Electrical Plumbing",
+        "usage": "Water pumps, residential systems"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Plumbing Materials",
+    "Brand": "Havells",
+    "image":"public/assets/images/plumbingmaterial/havells.jpg",
+    "category": [
+      {
+        "type": "Water Heaters & Electrical",
+        "usage": "Geysers, pumps, fixtures"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Plumbing Materials",
+    "Brand": "Jaquar",
+    "image":"public/assets/images/plumbingmaterial/jaquar.jpg",
+    "category": [
+      {
+        "type": "Bathroom Fixtures",
+        "usage": "Faucets, showers, sanitary fittings"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Plumbing Materials",
+    "Brand": "Hindware",
+    "image":"public/assets/images/plumbingmaterial/hindware.webp",
+    "category": [
+      {
+        "type": "Sanitaryware & Plumbing",
+        "usage": "Toilets, basins, bathroom solutions"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "products": "Plumbing Materials",
+    "Brand": "CERA",
+    "image":"public/assets/images/plumbingmaterial/cera.avif",
+    "category": [
+      {
+        "type": "Sanitaryware & Faucets",
+        "usage": "Bathroom fixtures, wash basins"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "products": "Plumbing Materials",
+    "Brand": "Parryware (Roca India)",
+    "image":"public/assets/images/plumbingmaterial/parryware.png",
+    "category": [
+      {
+        "type": "Sanitaryware",
+        "usage": "Toilets, bathroom fittings"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "products": "Plumbing Materials",
+    "Brand": "Grohe",
+    "image":"public/assets/images/plumbingmaterial/grohe.jpg",
+    "category": [
+      {
+        "type": "Premium Plumbing Fixtures",
+        "usage": "Luxury bathrooms, high-end projects"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "products": "Plumbing Materials",
+    "Brand": "Kohler India",
+    "image":"public/assets/images/plumbingmaterial/kohler.jpeg",
+    "category": [
+      {
+        "type": "Premium Sanitaryware",
+        "usage": "Luxury residential and commercial bathrooms"
+      }
+    ]
+  }
+]
+}

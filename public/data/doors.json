@@ -1,0 +1,136 @@
+{
+"doors":[
+  {
+    "id": 1,
+    "products": "Doors",
+    "Brand": "Century Doors",
+    "image": "assets/images/doors/century.jpeg",
+    "category": [
+      {
+        "type": "Premium Wooden Doors",
+        "usage": "Residential, commercial interiors"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Doors",
+    "Brand": "Greenply Doors",
+    "image": "assets/images/doors/greenply.jpg",
+    "category": [
+      {
+        "type": "Eco-Friendly Doors",
+        "usage": "Homes, offices, moisture-resistant applications"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Doors",
+    "Brand": "Kitply Doors",
+    "image": "assets/images/doors/kitply.jpg",
+    "category": [
+      {
+        "type": "Budget Decorative Doors",
+        "usage": "Residential interiors"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Doors",
+    "Brand": "Duro Doors",
+    "image": "assets/images/doors/durodoors.jpg",
+    "category": [
+      {
+        "type": "Luxury Designer Doors",
+        "usage": "Villas, premium projects"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Doors",
+    "Brand": "Godrej Doors",
+    "image": "assets/images/doors/godrej.jpg",
+    "category": [
+      {
+        "type": "Steel & Security Doors",
+        "usage": "Main doors, apartments, offices"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Doors",
+    "Brand": "Masonite Doors",
+    "image": "assets/images/doors/masonite.jpg",
+    "category": [
+      {
+        "type": "Global Door Brand",
+        "usage": "Molded panel doors, interiors"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Doors",
+    "Brand": "Tata Pravesh",
+    "image": "assets/images/doors/tatapravesh.jpg",
+    "category": [
+      {
+        "type": "Steel Entrance Doors",
+        "usage": "Main entrance, security doors"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Doors",
+    "Brand": "Shakti Hormann",
+    "image": "assets/images/doors/shaktihormann.jpeg",
+    "category": [
+      {
+        "type": "Industrial & Garage Doors",
+        "usage": "Industrial buildings, warehouses"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Doors",
+    "Brand": "Tressa Doors",
+    "image": "assets/images/doors/tressa.jpg",
+    "category": [
+      {
+        "type": "Designer Flush Doors",
+        "usage": "Modern homes, commercial interiors"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Doors",
+    "Brand": "Greenlam Doors",
+    "image": "assets/images/doors/greenlam.jpeg",
+    "category": [
+      {
+        "type": "Laminated Doors",
+        "usage": "Offices, commercial spaces"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Doors",
+    "Brand": "Century Ply (WPC)",
+    "image": "assets/images/doors/centurywpc.jpg",
+    "category": [
+      {
+        "type": "WPC Doors",
+        "usage": "Bathrooms, kitchens (waterproof areas)"
+      }
+    ]
+  }
+]
+}

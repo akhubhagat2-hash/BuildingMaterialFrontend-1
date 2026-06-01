@@ -1,0 +1,135 @@
+{
+"reinforcedsteel":
+[
+  {
+    "id": 1,
+    "products": "Reinforced Steel",
+    "Brand": "Tata Tiscon",
+    "category": [
+      {
+        "size_mm": "6, 8, 10, 12, 16, 20, 25, 32",
+        "material": "TMT Steel",
+        "grade": "Fe 500, Fe 550D",
+        "description": "Premium TMT bars for residential, commercial, high-rise buildings, and small works"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Reinforced Steel",
+    "Brand": "JSW Neosteel",
+    "category": [
+      {
+        "size_mm": "6–32 mm",
+        "material": "High-Strength TMT",
+        "grade": "Fe 500D, Fe 550D",
+        "description": "High-strength steel for infrastructure and heavy-load structures"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Reinforced Steel",
+    "Brand": "Jindal Panther",
+    "category": [
+      {
+        "size_mm": "6–32 mm",
+        "material": "Structural TMT",
+        "grade": "Fe 500D",
+        "description": "Reliable TMT bars for RCC works, bridges, and buildings"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Reinforced Steel",
+    "Brand": "SAIL TMT",
+    "category": [
+      {
+        "size_mm": "6–40 mm",
+        "material": "TMT Steel",
+        "grade": "Fe 415, Fe 500",
+        "description": "Government-grade steel for public infrastructure and large projects"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Reinforced Steel",
+    "Brand": "Kamdhenu NXT",
+    "category": [
+      {
+        "size_mm": "6–32 mm",
+        "material": "Branded TMT",
+        "grade": "Fe 500, Fe 550",
+        "description": "Widely used for residential and commercial construction"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Reinforced Steel",
+    "Brand": "Shyam Steel",
+    "category": [
+      {
+        "size_mm": "6–32 mm",
+        "material": "Structural Steel",
+        "grade": "Fe 500D",
+        "description": "Durable steel for general and coastal construction"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Reinforced Steel",
+    "Brand": "Prime Gold",
+    "category": [
+      {
+        "size_mm": "6–32 mm",
+        "material": "Reinforcement Steel",
+        "grade": "Fe 500D",
+        "description": "Premium reinforcement for high-quality RCC and outdoor structures"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Reinforced Steel",
+    "Brand": "Vizag Steel (RINL)",
+    "category": [
+      {
+        "size_mm": "8–40 mm",
+        "material": "Government Steel",
+        "grade": "Fe 500",
+        "description": "Heavy-duty steel for industrial and marine construction"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Reinforced Steel",
+    "Brand": "Electrosteel",
+    "category": [
+      {
+        "size_mm": "6–32 mm",
+        "material": "Engineering Steel",
+        "grade": "Fe 500D",
+        "description": "Used in infrastructure, pipelines, slabs, and pavements"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Reinforced Steel",
+    "Brand": "SRMB Steel",
+    "category": [
+      {
+        "size_mm": "6–32 mm",
+        "material": "TMT Steel",
+        "grade": "Fe 500D",
+        "description": "General-purpose steel for residential, commercial, and plaster reinforcement"
+      }
+    ]
+  }
+]
+}

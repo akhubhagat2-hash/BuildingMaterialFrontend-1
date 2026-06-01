@@ -1,0 +1,45 @@
+{
+  "orders": [
+    {
+      "id": 1001,
+      "customer": "Akhil",
+      "product": "Steel Rod",
+      "amount": 12000,
+      "date": "22 May 2026",
+      "status": "Delivered"
+    },
+
+    {
+      "id": 1002,
+      "customer": "Rahul",
+      "product": "Cement Bag",
+      "amount": 8500,
+      "date": "23 May 2026",
+      "status": "Pending"
+    },
+    {
+      "id": 1003,
+      "customer": "Amit",
+      "product": "PVC Pipe",
+      "amount": 4500,
+      "date": "24 May 2026",
+      "status": "Delivered"
+    },
+    {
+      "id": 1004,
+      "customer": "Bhanu",
+      "product": "Bricks",
+      "amount": 2000,
+      "date": "25 May 2026",
+      "status": "Cancelled"
+    },
+    {
+      "id": 1005,
+      "customer": "Rozin",
+      "product": "Wooden Planks",
+      "amount": 16000,
+      "date": "26 May 2026",
+      "status": "Pending"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "products": [
+    { "id": 1, "name": "Steel Rod" },
+    { "id": 2, "name": "Cement Bag" }
+  ],
+
+  "orders": [
+    { "id": 101, "status": "Completed", "amount": 5000 },
+    { "id": 102, "status": "Pending", "amount": 3000 }
+  ],
+
+  "users": [
+    { "id": 1, "name": "Akhil" },
+    { "id": 2, "name": "Rahul" }
+  ],
+
+  "categories": [
+    { "id": 1, "name": "Construction" },
+    { "id": 2, "name": "Steel" }
+  ],
+
+  "vendors": [
+    { "id": 1, "name": "ABC Supplier" },
+    { "id": 2, "name": "BuildMart" }
+  ]
+}
+

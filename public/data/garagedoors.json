@@ -1,0 +1,125 @@
+{
+"garagedoors":[
+  {
+    "id": 1,
+    "products": "Garage Doors",
+    "Brand": "Hörmann",
+    "category": [
+      {
+        "type": "Premium Garage Doors",
+        "usage": "Residential, industrial, high-end projects"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Garage Doors",
+    "Brand": "Gandhi Automations",
+    "category": [
+      {
+        "type": "Industrial & Sectional Doors",
+        "usage": "Warehouses, factories, commercial buildings"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Garage Doors",
+    "Brand": "Shakti Hormann",
+    "category": [
+      {
+        "type": "Garage & Industrial Doors",
+        "usage": "Residential + industrial automation"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Garage Doors",
+    "Brand": "Dynador",
+    "category": [
+      {
+        "type": "Sectional & Rolling Doors",
+        "usage": "Residential and commercial garages"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Garage Doors",
+    "Brand": "Smart India Enterprises",
+    "category": [
+      {
+        "type": "Automatic Garage Doors",
+        "usage": "Homes, modern automated garages"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Garage Doors",
+    "Brand": "Technodoors",
+    "category": [
+      {
+        "type": "Industrial Garage Doors",
+        "usage": "Factories, warehouses"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Garage Doors",
+    "Brand": "Doorform Industries",
+    "category": [
+      {
+        "type": "Rolling Shutter Doors",
+        "usage": "Garages, shops, industrial spaces"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Garage Doors",
+    "Brand": "Ideal Shutters",
+    "category": [
+      {
+        "type": "Rolling & Garage Doors",
+        "usage": "Industrial and commercial applications"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Garage Doors",
+    "Brand": "Zenith Doors",
+    "category": [
+      {
+        "type": "Insulated Garage Doors",
+        "usage": "Energy-efficient buildings"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Garage Doors",
+    "Brand": "Doortech India",
+    "category": [
+      {
+        "type": "Sectional Garage Doors",
+        "usage": "Residential and industrial garages"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Garage Doors",
+    "Brand": "Smart Rolling Shutters",
+    "category": [
+      {
+        "type": "Automated Shutters",
+        "usage": "Garages, warehouses"
+      }
+    ]
+  }
+]
+}

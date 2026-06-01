@@ -1,0 +1,185 @@
+{
+"tiles&flooring":
+[
+  {
+    "id": 1,
+    "products": "Tiles & Flooring",
+    "Brand": "Kajaria Ceramics",
+    "image":"public/assets/images/tilesflooring/kajaria.jpeg",
+    "category": [
+      {
+        "type": "Ceramic & Vitrified Tiles",
+        "usage": "Residential, commercial flooring & wall tiles"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Tiles & Flooring",
+    "Brand": "Somany Ceramics",
+    "image":"public/assets/images/tilesflooring/somany.jpeg",
+    "category": [
+      {
+        "type": "Tiles & Sanitary Solutions",
+        "usage": "Homes, offices, bathrooms"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Tiles & Flooring",
+    "Brand": "Asian Granito",
+    "image":"public/assets/images/tilesflooring/asian.jpeg",
+    "category": [
+      {
+        "type": "Vitrified & Porcelain Tiles",
+        "usage": "High-traffic areas, commercial spaces"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Tiles & Flooring",
+    "Brand": "Nitco Tiles",
+    "image":"public/assets/images/tilesflooring/nitco.jpeg",
+    "category": [
+      {
+        "type": "Premium Tiles",
+        "usage": "Luxury homes, designer interiors"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Tiles & Flooring",
+    "Brand": "Johnson Tiles (H&R Johnson)",
+    "image":"public/assets/images/tilesflooring/johnson.jpeg",
+    "category": [
+      {
+        "type": "Ceramic & Vitrified Tiles",
+        "usage": "Residential and commercial buildings"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Tiles & Flooring",
+    "Brand": "Orientbell Tiles",
+    "image":"public/assets/images/tilesflooring/orientbell.jpg",
+    "category": [
+      {
+        "type": "Digital & Designer Tiles",
+        "usage": "Modern homes, decorative flooring"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Tiles & Flooring",
+    "Brand": "Simpolo Ceramics",
+    "image":"public/assets/images/tilesflooring/simpolo.jpeg",
+    "category": [
+      {
+        "type": "Premium Tiles",
+        "usage": "High-end interiors and exteriors"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Tiles & Flooring",
+    "Brand": "Varmora Granito",
+    "image":"public/assets/images/tilesflooring/varmora.avif",
+    "category": [
+      {
+        "type": "Porcelain & Vitrified Tiles",
+        "usage": "Residential and commercial use"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Tiles & Flooring",
+    "Brand": "Rak Ceramics India",
+    "image":"public/assets/images/tilesflooring/rak.jpeg",
+    "category": [
+      {
+        "type": "International Tile Brand",
+        "usage": "Premium projects, commercial spaces"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Tiles & Flooring",
+    "Brand": "CERA Tiles",
+    "image":"public/assets/images/tilesflooring/cera.jpeg",
+    "category": [
+      {
+        "type": "Tiles & Bathroom Solutions",
+        "usage": "Residential interiors"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Tiles & Flooring",
+    "Brand": "Greenlam Flooring",
+    "image":"public/assets/images/tilesflooring/greenlam.webp",
+    "category": [
+      {
+        "type": "Laminate & Wooden Flooring",
+        "usage": "Homes, offices, interior flooring"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "products": "Tiles & Flooring",
+    "Brand": "Pergo (Unilin)",
+    "image":"public/assets/images/tilesflooring/pergo.jpeg",
+    "category": [
+      {
+        "type": "Premium Laminate Flooring",
+        "usage": "High-end residential and commercial flooring"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "products": "Tiles & Flooring",
+    "Brand": "Armstrong Flooring",
+    "image":"public/assets/images/tilesflooring/armstrong.png",
+    "category": [
+      {
+        "type": "Vinyl & Commercial Flooring",
+        "usage": "Offices, hospitals, commercial interiors"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "products": "Tiles & Flooring",
+    "Brand": "Tarkett",
+    "image":"public/assets/images/tilesflooring/tarkett.jpg",
+    "category": [
+      {
+        "type": "Vinyl & Sports Flooring",
+        "usage": "Hospitals, gyms, sports areas"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "products": "Tiles & Flooring",
+    "Brand": "Responsive Industries",
+    "image":"public/assets/images/tilesflooring/responsive.jpeg",
+    "category": [
+      {
+        "type": "PVC & Vinyl Flooring",
+        "usage": "Industrial and commercial flooring"
+      }
+    ]
+  }
+]
+}

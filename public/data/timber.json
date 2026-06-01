@@ -1,0 +1,104 @@
+{
+"timber":
+[
+{
+    "id": 1,
+    "products": "Timber",
+    "image": "/public/assets/images/timber/century-ply.jpeg",
+    "Brand": "CenturyPly",
+    "category": [
+      {"size": "8x4", "material": "Premium Plywood", "thickness_mm": "6-25", "description": "Furniture, interiors"}
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Timber",
+    "Brand": "Greenply",
+    "image":"/public/assets/images/timber/greenply.jpg",
+    "category": [
+      {"size": "8x4", "material": "Eco-Friendly Plywood", "thickness_mm": "6-19", "description": "Residential & commercial"}
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Timber",
+    "Brand": "Kitply",
+    "image":"/public/assets/images/timber/kitply.webp",
+    "category": [
+      {"size": "8x4", "material": "Mid-Range Plywood", "thickness_mm": "6-19", "description": "Budget furniture"}
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Timber",
+    "Brand": "Action TESA",
+    "image":"/public/assets/images/timber/actiontesa.avif",
+    "category": [
+      {"size": "8x4", "material": "MDF / Particle Board", "thickness_mm": "6-25", "description": "Modular furniture"}
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Timber",
+    "Brand": "Archidply",
+    "image":"/public/assets/images/timber/archidply.jpg",
+    "category": [
+      {"size": "8x4", "material": "Marine Plywood", "thickness_mm": "6-25", "description": "Outdoor, moisture areas"}
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Timber",
+    "Brand": "Sarda Plywood",
+    "image":"/public/assets/images/timber/sardaply.avif",
+    "category": [
+      {"size": "8x4", "material": "Commercial Plywood", "thickness_mm": "6-19", "description": "General use"}
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Timber",
+    "Brand": "Sainik Plywood",
+    "image":"/public/assets/images/timber/sainikply.webp",
+    "category": [
+      {"size": "8x4", "material": "Structural Plywood", "thickness_mm": "6-25", "description": "Construction, formwork"}
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Timber",
+    "Brand": "National Plywood",
+    "image":"/public/assets/images/timber/nationalply.avif",
+    "category": [
+      {"size": "8x4", "material": "Laminated Plywood", "thickness_mm": "6-25", "description": "Furniture, interiors"}
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Timber",
+    "Brand": "Austin Plywood",
+    "image":"/public/assets/images/timber/austinply.jpg",
+    "category": [
+      {"size": "8x4", "material": "Premium Plywood", "thickness_mm": "6–25", "description": "Export-quality plywood for high-end interiors and furniture"}
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Timber",
+    "Brand": "Sylvan Ply",
+    "image":"/public/assets/images/timber/sylvanply.jpg",
+    "category": [
+      {"size": "8x4", "material": "Affordable Plywood", "thickness_mm": "6–19", "description": "Budget-friendly plywood for residential furniture and interior applications"}
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Timber",
+    "Brand": "Greenpanel",
+    "image":"/public/assets/images/timber/greenpanel.jpg",
+    "category": [
+      {"size": "8x4", "material": "MDF & Wood Panels", "thickness_mm": "6–25", "description": "MDF boards for modular furniture and office interiors"}
+    ]
+  }
+]
+}

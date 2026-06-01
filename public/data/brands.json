@@ -1,0 +1,18 @@
+[
+  { "id": 1, "name": "UltraTech", "logo": "/assets/images/Brands/Ultratech.png", "url": "https://www.ultratechcement.com" },
+  { "id": 2, "name": "Dalmia", "logo": "/assets/images/Brands/dalmia.jpg", "url": "https://www.dalmiacement.com" },
+  { "id": 3, "name": "ACC", "logo": "/assets/images/Brands/Acc.png", "url": "https://www.acclimited.com" },
+  { "id": 4, "name": "Ambuja", "logo": "/assets/images/Brands/Ambuja.png", "url": "https://www.ambujacement.com" },
+  { "id": 5, "name": "Jaquar", "logo": "/assets/images/Brands/jaquar.avif", "url": "https://www.jaquar.com" },
+  { "id": 6, "name": "Hindware", "logo": "/assets/images/Brands/Hindware.png", "url": "https://www.hindwarehomes.com" },
+  { "id": 7, "name": "Cera", "logo": "/assets/images/Brands/Cera.png", "url": "https://www.cera-india.com" },
+  { "id": 8, "name": "Kajaria", "logo": "/assets/images/Brands/Kajaria.png", "url": "https://www.kajariaceramics.com" },
+  { "id": 9, "name": "Somany", "logo": "/assets/images/Brands/Somany.png", "url": "https://www.somanyceramics.com" },
+  { "id": 10, "name": "Varmora", "logo": "/assets/images/Brands/Varmora.png", "url": "https://www.varmora.com" },
+  { "id": 11, "name": "Asian Paints", "logo": "/assets/images/Brands/Asianpaint..jpeg", "url": "https://www.asianpaints.com" },
+  { "id": 12, "name": "Berger", "logo": "/assets/images/Brands/Berger.png", "url": "https://www.bergerpaints.com" },
+  { "id": 13, "name": "Dulux", "logo": "/assets/images/Brands/dulux.jpeg", "url": "https://www.dulux.in" },
+  { "id": 14, "name": "Havells", "logo": "/assets/images/Brands/Havells.png", "url": "https://www.havells.com" },
+  { "id": 15, "name": "Anchor", "logo": "/assets/images/Brands/Anchor.png", "url": "https://lsin.panasonic.com" },
+  { "id": 16, "name": "Polycab", "logo": "/assets/images/Brands/Polycab.png", "url": "https://www.polycab.com" }
+]

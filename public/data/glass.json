@@ -1,0 +1,125 @@
+{
+"glass":[
+  {
+    "id": 1,
+    "products": "Glass",
+    "Brand": "Asahi India Glass (AIS)",
+    "category": [
+      {
+        "type": "Float & Raw Glass",
+        "usage": "Base glass for windows, doors, mirrors, processing"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Glass",
+    "Brand": "Saint-Gobain Glass India",
+    "category": [
+      {
+        "type": "Premium Float Glass",
+        "usage": "Architectural glass, high-performance applications"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Glass",
+    "Brand": "Guardian Glass",
+    "category": [
+      {
+        "type": "Float & Coated Glass",
+        "usage": "Facades, solar control glass"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Glass",
+    "Brand": "JSW Glass",
+    "category": [
+      {
+        "type": "Float Glass Manufacturer",
+        "usage": "Raw glass supply for construction and processing"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Glass",
+    "Brand": "Gold Plus Glass",
+    "category": [
+      {
+        "type": "Float Glass",
+        "usage": "General construction, window glass"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Glass",
+    "Brand": "Gujarat Guardian Limited",
+    "category": [
+      {
+        "type": "Float & Mirror Glass",
+        "usage": "Base material for processed glass"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Glass",
+    "Brand": "HNG Float Glass",
+    "category": [
+      {
+        "type": "Industrial Float Glass",
+        "usage": "Large-scale construction, raw glass supply"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Glass",
+    "Brand": "Modi Float Glass (Modiguard)",
+    "category": [
+      {
+        "type": "Float & Processed Glass",
+        "usage": "Windows, doors, interior applications"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Glass",
+    "Brand": "Sezal Glass",
+    "category": [
+      {
+        "type": "Processed Base Glass",
+        "usage": "Interior and exterior architectural glass"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Glass",
+    "Brand": "Borosil Renewables",
+    "category": [
+      {
+        "type": "Specialty Glass",
+        "usage": "Solar panels, industrial applications"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Glass",
+    "Brand": "Nova Glass Tech",
+    "category": [
+      {
+        "type": "Architectural Glass",
+        "usage": "Facades, skylights, partitions"
+      }
+    ]
+  }
+]
+}

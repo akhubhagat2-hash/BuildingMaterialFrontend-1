@@ -1,0 +1,245 @@
+{
+"electricalcomponents":
+[
+  {
+    "id": 1,
+    "products": "Electrical Components",
+    "Brand": "Havells",
+    "image":"public/assets/images/electricalcomponents/havells.jpg",
+    "category": [
+      {
+        "type": "Electrical Equipment",
+        "usage": "Wires, switches, lighting, fans"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Electrical Components",
+    "Brand": "Anchor (Panasonic)",
+    "image":"public/assets/images/electricalcomponents/anchor.png",
+    "category": [
+      {
+        "type": "Switches & Wiring Devices",
+        "usage": "Switches, sockets, home electrical fittings"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Electrical Components",
+    "Brand": "Polycab",
+    "image":"public/assets/images/electricalcomponents/polycab.jpg",
+    "category": [
+      {
+        "type": "Wires & Cables",
+        "usage": "Power cables, building wiring"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Electrical Components",
+    "Brand": "Finolex Cables",
+    "image":"public/assets/images/electricalcomponents/finolex.jpg",
+    "category": [
+      {
+        "type": "Electrical Cables",
+        "usage": "Residential and industrial wiring"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Electrical Components",
+    "Brand": "RR Kabel",
+    "image":"public/assets/images/electricalcomponents/RR.jpeg",
+    "category": [
+      {
+        "type": "Wires & Electrical Products",
+        "usage": "Building wiring, cables"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Electrical Components",
+    "Brand": "KEI Industries",
+    "image":"public/assets/images/electricalcomponents/kei.jpeg",
+    "category": [
+      {
+        "type": "Power & Control Cables",
+        "usage": "Industrial and infrastructure wiring"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Electrical Components",
+    "Brand": "Legrand",
+    "image":"public/assets/images/electricalcomponents/legrand.jpg",
+    "category": [
+      {
+        "type": "Premium Electrical Systems",
+        "usage": "Switches, DBs, automation systems"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Electrical Components",
+    "Brand": "Schneider Electric",
+    "image":"public/assets/images/electricalcomponents/schneider.webp",
+    "category": [
+      {
+        "type": "Electrical & Automation",
+        "usage": "Circuit breakers, panels, smart systems"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Electrical Components",
+    "Brand": "Siemens",
+    "image":"public/assets/images/electricalcomponents/siemens.webp",
+    "category": [
+      {
+        "type": "Industrial Electrical",
+        "usage": "Control systems, transformers"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Electrical Components",
+    "Brand": "ABB",
+    "image":"public/assets/images/electricalcomponents/abb.jpeg",
+    "category": [
+      {
+        "type": "Power & Automation",
+        "usage": "Switchgear, industrial electrical systems"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Electrical Components",
+    "Brand": "L&T Electrical",
+    "image":"public/assets/images/electricalcomponents/lt.jpeg",
+    "category": [
+      {
+        "type": "Switchgear & Panels",
+        "usage": "Distribution boards, industrial systems"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "products": "Electrical Components",
+    "Brand": "Crompton",
+    "image":"public/assets/images/electricalcomponents/crompton.jpeg",
+    "category": [
+      {
+        "type": "Fans & Lighting",
+        "usage": "Residential and commercial lighting, fans"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "products": "Electrical Components",
+    "Brand": "Bajaj Electricals",
+    "image":"public/assets/images/electricalcomponents/bajaj.jpg",
+    "category": [
+      {
+        "type": "Lighting & Appliances",
+        "usage": "Lights, fans, home appliances"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "products": "Electrical Components",
+    "Brand": "Wipro Lighting",
+    "image":"public/assets/images/electricalcomponents/wipro.jpg",
+    "category": [
+      {
+        "type": "Lighting Solutions",
+        "usage": "LED lighting, commercial lighting"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "products": "Electrical Components",
+    "Brand": "Philips (Signify)",
+    "image":"public/assets/images/electricalcomponents/philips.jpeg",
+    "category": [
+      {
+        "type": "Lighting Systems",
+        "usage": "LED lights, smart lighting"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "products": "Electrical Components",
+    "Brand": "Syska LED",
+    "image":"public/assets/images/electricalcomponents/syska.jpeg",
+    "category": [
+      {
+        "type": "LED Lighting",
+        "usage": "Residential lighting"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "products": "Electrical Components",
+    "Brand": "V-Guard",
+    "image":"public/assets/images/electricalcomponents/vguard.jpeg",
+    "category": [
+      {
+        "type": "Electrical Appliances",
+        "usage": "Stabilizers, inverters, wiring"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "products": "Electrical Components",
+    "Brand": "Microtek",
+    "image":"public/assets/images/electricalcomponents/microtek.jpg",
+    "category": [
+      {
+        "type": "Power Backup Systems",
+        "usage": "Inverters, UPS"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "products": "Electrical Components",
+    "Brand": "Exide Industries",
+    "image":"public/assets/images/electricalcomponents/exide.png",
+    "category": [
+      {
+        "type": "Batteries",
+        "usage": "Power backup, UPS systems"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "products": "Electrical Components",
+    "Brand": "Amaron",
+    "image":"public/assets/images/electricalcomponents/amaron.png",
+    "category": [
+      {
+        "type": "Batteries",
+        "usage": "Inverters, backup power"
+      }
+    ]
+  }
+]
+}

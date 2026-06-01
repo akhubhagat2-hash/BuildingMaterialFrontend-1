@@ -1,0 +1,185 @@
+{
+"masonry":
+[
+  {
+    "id": 1,
+    "products": "Masonry",
+    "Brand": "Brick Masonry",
+    "category": [
+      {
+        "type": "Unit Masonry",
+        "description": "Construction using bricks and mortar",
+        "usage": "Walls, partitions"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Masonry",
+    "Brand": "Stone Masonry",
+    "category": [
+      {
+        "type": "Unit Masonry",
+        "description": "Construction using natural stones",
+        "usage": "Foundations, retaining walls"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Masonry",
+    "Brand": "Concrete Block Masonry",
+    "category": [
+      {
+        "type": "Unit Masonry",
+        "description": "Uses concrete blocks",
+        "usage": "Structural and partition walls"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Masonry",
+    "Brand": "Solid Block Masonry",
+    "category": [
+      {
+        "type": "Block Masonry",
+        "description": "Solid concrete blocks",
+        "usage": "Load bearing walls"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Masonry",
+    "Brand": "Hollow Block Masonry",
+    "category": [
+      {
+        "type": "Block Masonry",
+        "description": "Hollow concrete blocks",
+        "usage": "Lightweight walls"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Masonry",
+    "Brand": "Reinforced Masonry",
+    "category": [
+      {
+        "type": "Reinforced",
+        "description": "Masonry with steel reinforcement",
+        "usage": "Structural walls"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Masonry",
+    "Brand": "Cavity Wall Masonry",
+    "category": [
+      {
+        "type": "Wall System",
+        "description": "Double wall with air gap",
+        "usage": "Thermal insulation"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Masonry",
+    "Brand": "Composite Masonry",
+    "category": [
+      {
+        "type": "Mixed",
+        "description": "Combination of different materials",
+        "usage": "Decorative and structural"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Masonry",
+    "Brand": "Veneer Masonry",
+    "category": [
+      {
+        "type": "Facing",
+        "description": "Thin decorative outer layer",
+        "usage": "Building facades"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Masonry",
+    "Brand": "Dry Stone Masonry",
+    "category": [
+      {
+        "type": "Traditional",
+        "description": "No mortar used",
+        "usage": "Rural construction"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Masonry",
+    "Brand": "Ashlar Masonry",
+    "category": [
+      {
+        "type": "Stone Masonry",
+        "description": "Finely dressed stones",
+        "usage": "Premium construction"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "products": "Masonry",
+    "Brand": "Rubble Masonry",
+    "category": [
+      {
+        "type": "Stone Masonry",
+        "description": "Rough, irregular stones",
+        "usage": "Low cost construction"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "products": "Masonry",
+    "Brand": "Brick Veneer Masonry",
+    "category": [
+      {
+        "type": "Facing",
+        "description": "Brick outer layer only",
+        "usage": "Aesthetic walls"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "products": "Masonry",
+    "Brand": "Glass Block Masonry",
+    "category": [
+      {
+        "type": "Special",
+        "description": "Uses glass blocks",
+        "usage": "Decorative walls"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "products": "Masonry",
+    "Brand": "AAC Block Masonry",
+    "category": [
+      {
+        "type": "Modern",
+        "description": "Autoclaved aerated concrete blocks",
+        "usage": "Lightweight construction"
+      }
+    ]
+  }
+]
+}

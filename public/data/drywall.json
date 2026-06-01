@@ -1,0 +1,148 @@
+{
+"drywall":[
+  {
+    "id": 1,
+    "products": "Dry Wall",
+    "Brand": "Standard Gypsum Board",
+    "category": [
+      {
+        "type": "Basic Structural Partition",
+        "description": "Basic drywall used for interior walls and ceilings in non-special areas",
+        "usage": "Interior walls and ceilings in residential and commercial buildings"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Dry Wall",
+    "Brand": "Type X Drywall (Fire Rated)",
+    "category": [
+      {
+        "type": "Fire-Resistant Structural",
+        "description": "Fire-resistant gypsum board used in assemblies requiring rated fire protection",
+        "usage": "Fire-rated walls, ceilings, corridors, and stairwells"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Dry Wall",
+    "Brand": "Type C Drywall (Enhanced Fire Rated)",
+    "category": [
+      {
+        "type": "Fire-Resistant Structural",
+        "description": "Improved fire-rated board with better performance in high-temperature conditions",
+        "usage": "High fire-risk areas like shafts, exit routes, and critical partitions"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Dry Wall",
+    "Brand": "Shaft Liner Board",
+    "category": [
+      {
+        "type": "Shaft Wall System",
+        "description": "Specialized board used in elevator shafts and vertical service enclosures",
+        "usage": "Elevator shafts, duct shafts, and service risers"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Dry Wall",
+    "Brand": "Area Separation Wall Board",
+    "category": [
+      {
+        "type": "Fire Separation Structural",
+        "description": "Used in fire-rated separation walls between building units or structures",
+        "usage": "Fire separation between apartments, townhouses, and building units"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Dry Wall",
+    "Brand": "Core Board (Partition Core Panels)",
+    "category": [
+      {
+        "type": "Partition Structural Core",
+        "description": "Inner core material used in drywall partition systems for stability",
+        "usage": "Lightweight partition systems and modular walls"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Dry Wall",
+    "Brand": "High-Density Gypsum Board",
+    "category": [
+      {
+        "type": "High-Strength Structural",
+        "description": "Stronger drywall designed for high-traffic and demanding environments",
+        "usage": "High-traffic areas like offices, schools, hospitals"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Dry Wall",
+    "Brand": "Impact-Resistant Drywall",
+    "category": [
+      {
+        "type": "Impact-Resistant Structural",
+        "description": "Designed to resist physical damage in high-use areas",
+        "usage": "Schools, gyms, corridors, and public buildings"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Dry Wall",
+    "Brand": "Abuse-Resistant Drywall",
+    "category": [
+      {
+        "type": "Durability Structural",
+        "description": "Enhanced durability against scratches and wear",
+        "usage": "Commercial interiors, hallways, maintenance areas"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Dry Wall",
+    "Brand": "Moisture-Resistant Structural Board",
+    "category": [
+      {
+        "type": "Moisture-Resistant Structural",
+        "description": "Prevents moisture damage and mold growth",
+        "usage": "Bathrooms, kitchens, basements, humid environments"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Dry Wall",
+    "Brand": "Exterior Gypsum Sheathing Board",
+    "category": [
+      {
+        "type": "Exterior Structural Sheathing",
+        "description": "Installed on exterior walls as base for cladding",
+        "usage": "External wall sheathing systems"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "products": "Dry Wall",
+    "Brand": "Glass Mat Gypsum Board",
+    "category": [
+      {
+        "type": "Exterior/Moisture Sheathing",
+        "description": "Mold- and moisture-resistant board with fiberglass facing",
+        "usage": "Exterior walls, tile backing, moisture-prone areas"
+      }
+    ]
+  }
+]
+}

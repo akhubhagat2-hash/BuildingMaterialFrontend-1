@@ -1,0 +1,102 @@
+{
+"hvac":[
+{
+    "id": 1, 
+    "brand": "Daikin", 
+    "product": "HVAC System",
+    "category": "Air Conditioning Systems", 
+    "usage": "Residential, commercial HVAC"
+},
+{
+    "id": 2, 
+    "brand": "Voltas (Tata)", 
+    "product": "HVAC System",
+    "category": "HVAC & Cooling Systems", 
+    "usage": "Homes, offices, industrial cooling"
+},
+{
+    "id": 3, 
+    "brand": "Blue Star", 
+    "product": "HVAC System",
+    "category": "Commercial HVAC", 
+    "usage": "Offices, malls, hospitals"
+},
+{
+    "id": 4, 
+    "brand": "Carrier", 
+    "product": "HVAC System",
+    "category": "Global HVAC Systems", 
+    "usage": "Large commercial buildings, industries"
+},
+{
+    "id": 5, 
+    "brand": "Trane", 
+    "product": "HVAC System",
+    "category": "Industrial HVAC", 
+    "usage": "Infrastructure, high-performance cooling"
+},
+{
+    "id": 6, 
+    "brand": "LG HVAC", 
+    "product": "HVAC System",
+    "category": "VRF & Split AC Systems", 
+    "usage": "Homes, offices, smart buildings"
+},
+{
+    "id": 7, 
+    "brand": "Samsung HVAC", 
+    "product": "HVAC System",
+    "category": "Smart HVAC Systems", 
+    "usage": "Residential and commercial buildings"
+},
+{
+    "id": 8, 
+    "brand": "Mitsubishi Electric",
+    "product": "HVAC System",
+    "category": "Premium HVAC Systems", 
+    "usage": "High-end residential, commercial projects"
+},
+{
+    "id": 9, 
+    "brand": "Hitachi Cooling",
+    "product": "HVAC System",
+    "category": "Air Conditioning Systems",
+    "usage": "Residential and commercial cooling"
+},
+{
+    "id": 10, 
+    "brand": "Panasonic HVAC", 
+    "product": "HVAC System",
+    "category": "Air Conditioning Systems", 
+    "usage": "Homes, offices"
+},
+{
+    "id": 11, 
+    "brand": "Johnson Controls (York)", 
+    "product": "HVAC System",
+    "category": "Industrial HVAC", 
+    "usage": "Large buildings, central HVAC"
+},
+{
+    "id": 12, 
+    "brand": "Lennox", 
+    "product": "HVAC System",
+    "category": "HVAC Systems", 
+    "usage": "Commercial and industrial applications"
+},
+{
+    "id": 13, 
+    "brand": "Toshiba HVAC", 
+    "product": "HVAC System",
+    "category": "VRF Systems", 
+    "usage": "Offices, commercial spaces"
+},
+{
+    "id": 14, 
+    "brand": "Gree", 
+    "product": "HVAC System",
+    "category": "Air Conditioning Systems", 
+    "usage": "Residential, budget-friendly HVAC"
+}
+]
+}

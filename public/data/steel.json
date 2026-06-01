@@ -1,0 +1,134 @@
+{
+"steel":
+[
+  {
+    "id": 1,
+    "products" : "Steel",
+    "Brand": "Tata Tiscon",
+    "image": "assets/images/steel/tata-tiscon.webp",
+    "category": [
+      {"size_mm": "6–10 mm", "material_grade": "Fe 415", "thickness": "Standard TMT", "description": "Small residential work"},
+      {"size_mm": "10–16 mm", "material_grade": "Fe 500 / 500D", "thickness": "Standard TMT", "description": "Most common for house construction"},
+      {"size_mm": "12–20 mm", "material_grade": "Fe 500S / 550SD", "thickness": "High ductility", "description": "Earthquake-prone areas (J&K)"},
+      {"size_mm": "16–32 mm", "material_grade": "Fe 550 / 550D", "thickness": "High strength", "description": "High-rise, bridges"},
+      {"size_mm": "20–40 mm", "material_grade": "Fe 600", "thickness": "Heavy TMT", "description": "Infrastructure projects"},
+      {"size_mm": "10–25 mm", "material_grade": "CRS", "thickness": "Corrosion resistant", "description": "Coastal / damp areas"}
+    ]
+  },
+  {
+    "id": 2,
+    "products" : "Steel",
+    "Brand": "JSW Neo Steel",
+    "image":"assets/images/steel/jsw-neo-steel.webp",
+    "category": [
+      {"size_mm": "6–10 mm", "material_grade": "Fe 500 / 500D", "thickness": "Standard", "description": "House construction (most common)"},
+      {"size_mm": "10–20 mm", "material_grade": "Fe 550D", "thickness": "High strength", "description": "Buildings, seismic zones"},
+      {"size_mm": "16–32 mm", "material_grade": "Fe 600", "thickness": "Heavy duty", "description": "High-rise, infrastructure"},
+      {"size_mm": "10–25 mm", "material_grade": "CRS", "thickness": "Corrosion resistant", "description": "Damp / industrial zones"},
+      {"size_mm": "12–25 mm", "material_grade": "EQR / SEQR", "thickness": "Seismic grade", "description": "Earthquake-prone areas"}
+    ]
+  },
+  {
+    "id": 3,
+    "products" : "Steel",
+    "Brand": "SAIL TMT",
+    "image":"assets/images/steel/sailsteel.jpg",
+    "category": [
+      {"size_mm": "6–10 mm", "material_grade": "Fe 500", "thickness": "Standard", "description": "Normal house construction"},
+      {"size_mm": "10–16 mm", "material_grade": "Fe 500D", "thickness": "High ductility", "description": "Earthquake zones (recommended in J&K)"},
+      {"size_mm": "16–32 mm", "material_grade": "Fe 550 / 550D", "thickness": "High strength", "description": "High-rise buildings"},
+      {"size_mm": "20–40 mm", "material_grade": "Fe 600", "thickness": "Heavy TMT", "description": "Industrial & infrastructure"},
+      {"size_mm": "12–25 mm", "material_grade": "Fe 550D", "thickness": "Premium", "description": "High strength + flexibility"}
+    ]
+  },
+  {
+    "id": 4,
+    "products" : "Steel",
+    "Brand": "Jindal Panther",
+    "image":"assets/images/steel/jindalpanther.png",
+    "category": [
+      {"size_mm": "6–10 mm", "material_grade": "Fe 500D", "thickness": "Standard", "description": "House construction"},
+      {"size_mm": "12–20 mm", "material_grade": "Fe 550D", "thickness": "High strength", "description": "High-rise, heavy load"},
+      {"size_mm": "20–40 mm", "material_grade": "Fe 600", "thickness": "Heavy TMT", "description": "Mega projects"},
+      {"size_mm": "10–25 mm", "material_grade": "CRS", "thickness": "Corrosion resistant", "description": "Coastal / water exposure"},
+      {"size_mm": "20–40 mm", "material_grade": "Fe 600", "thickness": "Heavy duty", "description": "Infrastructure"}
+    ]
+  },
+  {
+    "id": 5,
+    "products" : "Steel",
+    "Brand": "Shyam Steel",
+    "image":"assets/images/steel/shyam-tmt.webp",
+    "category": [
+      {"size_mm": "6–10 mm", "material_grade": "Fe 415", "thickness": "Standard", "description": "Small houses"},
+      {"size_mm": "10–16 mm", "material_grade": "Fe 500 / 500D", "thickness": "Standard", "description": "Normal house construction"},
+      {"size_mm": "16–32 mm", "material_grade": "Fe 550D", "thickness": "High strength", "description": "Bridges, dams"},
+      {"size_mm": "10–25 mm", "material_grade": "CRS", "thickness": "Corrosion resistant", "description": "Moisture areas"},
+      {"size_mm": "20–40 mm", "material_grade": "Fe 600", "thickness": "Heavy TMT", "description": "Industrial projects"}
+    ]
+  },
+  {
+    "id": 6,
+    "products" : "Steel",
+    "Brand": "Kamdhenu Limited",
+    "image":"assets/images/steel/kamdhenu.webp",
+    "category": [
+      {"size_mm": "6–10 mm", "material_grade": "Fe 415", "thickness": "Standard", "description": "Small houses"},
+      {"size_mm": "10–16 mm", "material_grade": "Fe 500", "thickness": "Standard", "description": "General construction"},
+      {"size_mm": "10–20 mm", "material_grade": "Fe 500D", "thickness": "High ductility", "description": "Earthquake areas"},
+      {"size_mm": "16–32 mm", "material_grade": "Fe 550", "thickness": "High strength", "description": "Heavy structures"},
+      {"size_mm": "20–40 mm", "material_grade": "Fe 600", "thickness": "Heavy TMT", "description": "Mega projects"}
+    ]
+  },
+  {
+    "id": 7,
+    "products" : "Steel",
+    "Brand": "SRMB Steel",
+    "image":"assets/images/steel/srmbtmt.jpeg",
+    "category": [
+      {"size_mm": "6–10 mm", "material_grade": "Fe 415D", "thickness": "Standard", "description": "Small residential"},
+      {"size_mm": "10–16 mm", "material_grade": "Fe 500D", "thickness": "High ductility", "description": "Normal house construction"},
+      {"size_mm": "10–20 mm", "material_grade": "Fe 500S", "thickness": "Seismic", "description": "High seismic zones"},
+      {"size_mm": "16–32 mm", "material_grade": "Fe 550D", "thickness": "High strength", "description": "Bridges, high-rise"}
+    ]
+  },
+  {
+    "id": 8,
+    "products" : "Steel",
+    "Brand": "Amba Shakti",
+    "image":"assets/images/steel/Ambashakti.png",
+    "category": [
+      {"size_mm": "6–10 mm", "material_grade": "Fe 415", "thickness": "Standard", "description": "Small houses"},
+      {"size_mm": "10–16 mm", "material_grade": "Fe 500 / 500D", "thickness": "Standard", "description": "House construction"},
+      {"size_mm": "10–20 mm", "material_grade": "Fe 500SD", "thickness": "Seismic", "description": "Earthquake zones"},
+      {"size_mm": "16–32 mm", "material_grade": "Fe 550 / 550D", "thickness": "High strength", "description": "Heavy load projects"}
+    ]
+  },
+  {
+    "id": 9,
+    "products" : "Steel",
+    "Brand": "SEL Tiger TMT",
+    "image":"assets/images/steel/seltiger.jpg",
+    "category": [
+      {"size_mm": "6–10 mm", "material_grade": "Fe 415", "thickness": "Standard", "description": "Light construction"},
+      {"size_mm": "10–16 mm", "material_grade": "Fe 500 / 500D", "thickness": "Standard", "description": "House construction"},
+      {"size_mm": "10–20 mm", "material_grade": "Fe 500S", "thickness": "Seismic", "description": "Earthquake areas"},
+      {"size_mm": "16–32 mm", "material_grade": "Fe 550D", "thickness": "High strength", "description": "High-rise structures"}
+    ]
+  },
+  {
+    "id": 10,
+    "products" : "Steel",
+    "Brand": "Vizag Steel",
+    "image":"assets/images/steel/VIZAG-STEEL.jpg",
+    "category": [
+      {"size_mm": "6–10 mm", "material_grade": "Fe 500 / 500D", "thickness": "Standard", "description": "House construction"},
+      {"size_mm": "16–32 mm", "material_grade": "Fe 550D", "thickness": "High strength", "description": "High-rise, bridges"},
+      {"size_mm": "10–20 mm", "material_grade": "Fe 500S", "thickness": "Seismic", "description": "Earthquake areas"},
+      {"size_mm": "10–25 mm", "material_grade": "HSCRM", "thickness": "Corrosion resistant", "description": "Coastal / industrial zones"},
+      {"size_mm": "20–40 mm", "material_grade": "Fe 600", "thickness": "Heavy TMT", "description": "Infrastructure"}
+    ]
+  }
+
+]
+}

@@ -1,0 +1,147 @@
+{
+"adhesives":[
+  {
+    "id": 1,
+    "products": "Adhesives",
+    "Brand": "Fevicol (Pidilite)",
+    "category": [
+      {
+        "type": "Wood & General Adhesive",
+        "usage": "Furniture, carpentry, plywood bonding"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Adhesives",
+    "Brand": "Dr. Fixit (Pidilite)",
+    "category": [
+      {
+        "type": "Waterproofing Adhesives",
+        "usage": "Bathrooms, terraces, damp-proofing"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Adhesives",
+    "Brand": "Araldite",
+    "category": [
+      {
+        "type": "Epoxy Adhesive",
+        "usage": "Strong bonding, metal, glass, repairs"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Adhesives",
+    "Brand": "Mapei",
+    "category": [
+      {
+        "type": "Tile Adhesive & Grouts",
+        "usage": "Tile fixing, flooring systems"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Adhesives",
+    "Brand": "Roff (Pidilite)",
+    "category": [
+      {
+        "type": "Tile Adhesives",
+        "usage": "Ceramic, vitrified tile installation"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Adhesives",
+    "Brand": "Sika India",
+    "category": [
+      {
+        "type": "Construction Adhesives",
+        "usage": "Industrial bonding, waterproofing"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Adhesives",
+    "Brand": "Fosroc",
+    "category": [
+      {
+        "type": "Industrial Adhesives",
+        "usage": "Infrastructure, heavy-duty construction"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Adhesives",
+    "Brand": "Bostik",
+    "category": [
+      {
+        "type": "Global Adhesive Brand",
+        "usage": "Flooring, tiles, industrial bonding"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Adhesives",
+    "Brand": "Henkel (Loctite)",
+    "category": [
+      {
+        "type": "Industrial Adhesives",
+        "usage": "High-performance bonding, engineering applications"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Adhesives",
+    "Brand": "3M",
+    "category": [
+      {
+        "type": "Specialty Adhesives",
+        "usage": "Industrial, electrical, and finishing applications"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Adhesives",
+    "Brand": "MYK Laticrete",
+    "category": [
+      {
+        "type": "Tile & Stone Adhesives",
+        "usage": "Premium tile fixing systems"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "products": "Adhesives",
+    "Brand": "Ardex Endura",
+    "category": [
+      {
+        "type": "Tile Adhesives & Compounds",
+        "usage": "Flooring, tile installation"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "products": "Adhesives",
+    "Brand": "Asian Paints SmartCare",
+    "category": [
+      {
+        "type": "Waterproofing Adhesives",
+        "usage": "Wall protection, waterproof coatings"
+      }
+    ]
+  }
+]
+}

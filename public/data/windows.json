@@ -1,0 +1,137 @@
+{
+"windows":
+[
+  {
+    "id": 1,
+    "products": "Windows",
+    "Brand": "AIS Windows",
+    "image": "public/assets/images/window/AIS.webp",
+    "category": [
+      {
+        "type": "uPVC & Aluminium Windows",
+        "usage": "Residential, commercial buildings"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Windows",
+    "Brand": "Fenesta",
+    "image": "public/assets/images/window/fenesta.jpeg",
+    "category": [
+      {
+        "type": "uPVC & Aluminium Windows",
+        "usage": "Homes, apartments, villas"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Windows",
+    "Brand": "Eternia (Hindalco)",
+    "image":"public/assets/images/window/eternia.jpeg",
+    "category": [
+      {
+        "type": "Premium Aluminium Windows",
+        "usage": "High-end residential, luxury projects"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Windows",
+    "Brand": "Aluplast",
+    "image":"public/assets/images/window/aluplast.jpeg",
+    "category": [
+      {
+        "type": "German uPVC Systems",
+        "usage": "Energy-efficient homes, offices"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Windows",
+    "Brand": "Window World India",
+    "image":"public/assets/images/window/window.jpeg",
+    "category": [
+      {
+        "type": "Aluminium & uPVC Windows",
+        "usage": "Residential and commercial projects"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Windows",
+    "Brand": "Encraft",
+    "image":"public/assets/images/window/encraft.jpg",
+    "category": [
+      {
+        "type": "uPVC Windows",
+        "usage": "Modern homes, insulation-focused buildings"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Windows",
+    "Brand": "Tostem (LIXIL)",
+    "image":"public/assets/images/window/tostem.jpeg",
+    "category": [
+      {
+        "type": "Premium Aluminium Windows",
+        "usage": "High-end villas, commercial buildings"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Windows",
+    "Brand": "AluK",
+    "image":"public/assets/images/window/aluk.png",
+    "category": [
+      {
+        "type": "Aluminium Systems",
+        "usage": "Large commercial and architectural projects"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Windows",
+    "Brand": "Jindal Aluminium",
+    "image":"public/assets/images/window/jindal.jpg",
+    "category": [
+      {
+        "type": "Aluminium Window Systems",
+        "usage": "Fabrication and structural window systems"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Windows",
+    "Brand": "GREFET",
+    "image":"public/assets/images/window/grefet.webp",
+    "category": [
+      {
+        "type": "Aluminium Windows",
+        "usage": "Residential and commercial modern architecture"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Windows",
+    "Brand": "Domal",
+    "image":"public/assets/images/window/domal.jpg",
+    "category": [
+      {
+        "type": "Italian Aluminium Systems",
+        "usage": "Premium architectural projects"
+      }
+    ]
+  }
+]
+}

@@ -1,0 +1,137 @@
+{
+"painting&coating":
+[
+  {
+    "id": 1,
+    "products": "Painting & Coating",
+    "Brand": "Asian Paints",
+    "category": [
+      {
+        "type": "Decorative & Industrial Paint",
+        "usage": "Interior, exterior walls, waterproofing"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Painting & Coating",
+    "Brand": "Berger Paints",
+    "category": [
+      {
+        "type": "Decorative Coatings",
+        "usage": "Residential, commercial buildings"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Painting & Coating",
+    "Brand": "Nerolac (Kansai Nerolac)",
+    "category": [
+      {
+        "type": "Industrial & Decorative Paint",
+        "usage": "Metal coatings, automotive, buildings"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Painting & Coating",
+    "Brand": "Dulux (AkzoNobel)",
+    "category": [
+      {
+        "type": "Premium Paints",
+        "usage": "High-end interiors, exterior coatings"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Painting & Coating",
+    "Brand": "Indigo Paints",
+    "category": [
+      {
+        "type": "Decorative Paints",
+        "usage": "Interior walls, designer finishes"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Painting & Coating",
+    "Brand": "Shalimar Paints",
+    "category": [
+      {
+        "type": "Protective Coatings",
+        "usage": "Industrial, infrastructure"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Painting & Coating",
+    "Brand": "JSW Paints",
+    "category": [
+      {
+        "type": "Eco-Friendly Paints",
+        "usage": "Residential and commercial buildings"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Painting & Coating",
+    "Brand": "Birla Opus (Grasim)",
+    "category": [
+      {
+        "type": "Decorative Paints",
+        "usage": "Interior and exterior walls"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Painting & Coating",
+    "Brand": "Dr. Fixit (Pidilite)",
+    "category": [
+      {
+        "type": "Waterproofing Coatings",
+        "usage": "Roofs, bathrooms, terraces"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Painting & Coating",
+    "Brand": "Sika India",
+    "category": [
+      {
+        "type": "Construction Chemicals",
+        "usage": "Waterproofing, industrial coatings"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Painting & Coating",
+    "Brand": "Fosroc",
+    "category": [
+      {
+        "type": "Industrial Coatings",
+        "usage": "Infrastructure, concrete protection"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "products": "Painting & Coating",
+    "Brand": "Nippon Paint",
+    "category": [
+      {
+        "type": "Premium Decorative Paint",
+        "usage": "Residential and commercial interiors"
+      }
+    ]
+  }
+]
+}

@@ -1,0 +1,125 @@
+{
+"firedoors":[
+  {
+    "id": 1,
+    "products": "Fire Doors",
+    "Brand": "Godrej Interio",
+    "category": [
+      {
+        "type": "Steel Fire Doors",
+        "usage": "Residential, commercial, offices"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Fire Doors",
+    "Brand": "Tata Pravesh",
+    "category": [
+      {
+        "type": "Steel Fire Doors",
+        "usage": "Main entrance, apartments"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Fire Doors",
+    "Brand": "Shakti Hormann",
+    "category": [
+      {
+        "type": "Fire & Industrial Doors",
+        "usage": "Warehouses, industrial buildings"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Fire Doors",
+    "Brand": "Hörmann",
+    "category": [
+      {
+        "type": "Premium Fire Doors",
+        "usage": "High-end commercial, industrial projects"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Fire Doors",
+    "Brand": "Navair International",
+    "category": [
+      {
+        "type": "Fire-Rated Doors",
+        "usage": "Airports, hospitals, large infrastructure"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Fire Doors",
+    "Brand": "Promat India",
+    "category": [
+      {
+        "type": "Passive Fire Protection Doors",
+        "usage": "Fire-rated partitions, industrial use"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "products": "Fire Doors",
+    "Brand": "Pacific Fire Controls",
+    "category": [
+      {
+        "type": "Fire Safety Doors",
+        "usage": "Commercial buildings, safety systems"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "products": "Fire Doors",
+    "Brand": "Sukri Paints & Chemicals",
+    "category": [
+      {
+        "type": "Fire Doors & Coatings",
+        "usage": "Industrial fire protection"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "products": "Fire Doors",
+    "Brand": "Agni Fire Doors",
+    "category": [
+      {
+        "type": "Fire-Rated Doors",
+        "usage": "Staircases, emergency exits"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "products": "Fire Doors",
+    "Brand": "Radiant Fire Doors",
+    "category": [
+      {
+        "type": "Steel Fire Doors",
+        "usage": "Commercial buildings, offices"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "products": "Fire Doors",
+    "Brand": "KAP India",
+    "category": [
+      {
+        "type": "Fire Doors & Shutters",
+        "usage": "Industrial and commercial applications"
+      }
+    ]
+  }
+]
+}

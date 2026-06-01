@@ -1,0 +1,33 @@
+.myfooter{
+    background-color: #1a56b1;
+    color: white;
+    padding: 0.5rem;
+    margin: 0 ;
+    width: 100%;
+    position: relative;
+    bottom: 0;
+    margin-left: 248px;
+    width: calc(100% - 248px);    
+}
+.myfooter-full{
+    background-color: #1A56B1;
+    color: white;
+    padding: 0.5rem;
+    margin: 0 ;
+    width: calc(100%);
+    position: relative;
+    bottom: 0;
+}
+.footer-bottom {
+    text-align: center;
+}
+.footer-bottom p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+
+
+
+

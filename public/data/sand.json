@@ -1,0 +1,59 @@
+{
+"sand":
+[
+{
+    "id": 1,
+    "products": "Sand",
+    "Brand": "River Sand",
+    "image": "assets/images/sand/river-sand.jpeg",
+    "category": [
+      {"description": "Concrete, plastering", "use": "Concrete", "quality": "High"}
+    ]
+  },
+  {
+    "id": 2,
+    "products": "Sand",
+    "Brand": "Pit Sand",
+    "image":"assets/images/sand/PIT-SAND.jpg",
+    "category": [
+      {"description": "Extracted from pits", "use": "Masonry", "quality": "Medium"}
+    ]
+  },
+  {
+    "id": 3,
+    "products": "Sand",
+    "Brand": "Sea Sand",
+    "image":"assets/images/sand/seasand.jpeg",
+    "category": [
+      {"description": "Not recommended", "use": "Limited use", "quality": "Low"}
+    ]
+  },
+  {
+    "id": 4,
+    "products": "Sand",
+    "Brand": "Manufactured Sand",
+    "image":"assets/images/sand/manufacturedsand.webp",
+    "category": [
+      {"description": "Crushed rock", "use": "Concrete, plastering", "quality": "High"}
+    ]
+  },
+  {
+    "id": 5,
+    "products": "Sand",
+    "Brand": "Recycled Sand",
+    "image":"assets/images/sand/recycledsand.webp",
+    "category": [
+      {"description": "From construction waste", "use": "Non-structural", "quality": "Variable"}
+    ]
+  },
+  {
+    "id": 6,
+    "products": "Sand",
+    "Brand": "Crushed Sand",
+    "image":"assets/images/sand/crushedsand.jpg",
+    "category": [
+      {"description": "Crushed stone", "use": "Concrete, plastering", "quality": "High"}
+    ]
+  }
+]
+}

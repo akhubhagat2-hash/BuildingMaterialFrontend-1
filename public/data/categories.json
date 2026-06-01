@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Steel"
+  },
+  {
+    "id": 2,
+    "name": "Cement"
+  },
+  {
+    "id": 3,
+    "name": "Pipes"
+  },
+  {
+    "id": 4,
+    "name": "Bricks"
+  },
+  {
+    "id": 5,
+    "name": "Tiles"
+  },
+  {
+    "id": 6,
+    "name": "Paint"
+  },
+  {
+    "id": 7,
+    "name": "Electrical"
+  },
+  {
+    "id": 8,
+    "name": "Plumbing"
+  }
+]

@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+}
+
+.active{
+    background-color: #050d2283;
+}
+
+
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    background-color: #1a56b1;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav .title img{
+    /* margin: 1.5rem; */
+    max-width: 50%;
+    text-decoration: none;
+    color: white;
+}
+
+/* nav ul li a{
+    
+    border-radius: 0.5rem;
+
+} */
+
+/* nav ul li a:hover{
+    background-color:rgb(129, 129, 240);
+} */
+
+
+/* .login{
+    margin-right: 156px;
+} */
+
+/* .title{
+    margin-left: 30px;
+} */
+
+/* .logo{
+    margin-left: 59px;
+} */
